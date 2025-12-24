@@ -1,0 +1,7 @@
+palindrome_assignment_module.palindrome:
+  path: "/palindrome-assignment-module/palindrome"
+  defaults:
+    _title: "Form for accepting string"
+    _form: 'Drupal\palindrome_assignment_module\Form\PalindromeForm'
+  requirements:
+    _permission: "access content"

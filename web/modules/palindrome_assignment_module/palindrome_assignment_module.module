@@ -1,0 +1,19 @@
+<?php
+
+/**
+ * @file
+ * Primary module hooks for palindrome_assignment_module module.
+ */
+
+
+use Drupal\Core\Routing\RouteMatchInterface;
+
+/**
+ * Implementing hook_help() below
+ */
+function palindrome_assignment_module_help($route_name, RouteMatchInterface $route_match) {
+  if ($route_name === 'help.page.palindrome_assignment_module') {
+    return t('<p>The palindrome_assignment_module  provides a form that checks whether a given string is a palindrome and also validate based on leading/trailing whitespaces.</p>
+      <p>Enter a word or phrase, submit the form, and the module will indicate whether it reads the same forwards and backwards. Go on trying.</p>');
+  }
+}

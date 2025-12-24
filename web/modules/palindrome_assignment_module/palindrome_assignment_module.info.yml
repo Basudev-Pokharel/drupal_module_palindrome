@@ -1,0 +1,5 @@
+name: 'palindrome_assignment_module'
+type: module
+description: 'This module finds out the palindrome of strings and it has all the things to filter out that leading/trailing whitespaces as well'
+package: Custom
+core_version_requirement: ^10 || ^11
